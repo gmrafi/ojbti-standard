@@ -1,0 +1,34 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Census outputs and local runs
+checkpoints/
+test_run/
+*.parquet
+*.csv.gz
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Local secrets and credentials
+.secrets/
+secrets/
+local_secrets/
+.credentials/
+credentials.json
+credentials*.json
+*_credentials.json
+service-account*.json
+*.pem
+*.key
+*.p12
+*.secret
+*.secrets
+secrets.*
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
