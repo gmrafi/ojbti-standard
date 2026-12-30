@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use OJBTI, please cite this repository."
+title: "Open Journal Bibliographic Transparency Index (OJBTI)"
+type: software
+version: "2.0"
+authors:
+  - family-names: Rafi
+    given-names: Md Golam Mubasshir
+    orcid: "https://orcid.org/0009-0007-4015-8354"
+repository-code: "https://github.com/gmrafi/ojbti-standard"
